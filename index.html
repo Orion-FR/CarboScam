@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>CarboScam — Calculateur fiscal auto 2026 (CO2, poids, carte grise)</title>
+  <title>CarboScam : Calculateur fiscal auto 2026 (CO2, poids, carte grise)</title>
   <meta name="description" content="Calculez en 10 secondes combien l'État va vous tondre : malus CO2, malus au poids et carte grise 2026, pour véhicules neufs et imports d'occasion. Barèmes officiels, humour gratuit.">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💸</text></svg>">
   <link rel="preconnect" href="https://data.ademe.fr">
@@ -14,8 +14,8 @@
 <header class="hero">
   <h1>Carbo<span class="accent">Scam</span><span class="tm">™</span></h1>
   <p class="tagline">Le simulateur <em>officiel</em>* de la tonte fiscale automobile française.</p>
-  <p class="sub">Malus CO2 + malus au poids + carte grise — véhicules neufs &amp; imports d'occasion, barèmes 2015 → 2026.</p>
-  <p class="asterisk">*pas du tout officiel, mais les barèmes le sont. Hélas.</p>
+  <p class="sub">Malus CO2 + malus au poids + carte grise ; véhicules neufs &amp; imports d'occasion, barèmes 2015 → 2026.</p>
+  <p class="asterisk">*pas du tout officiel, mais les barèmes le sont. Hélas...</p>
 </header>
 
 <main>
@@ -39,7 +39,7 @@
 
     <div id="bloc-import" class="grid-2" hidden>
       <div class="champ">
-        <label for="mois">1<sup>re</sup> immatriculation — mois</label>
+        <label for="mois">1<sup>re</sup> immatriculation, mois</label>
         <select id="mois">
           <option value="1">Janvier</option><option value="2">Février</option>
           <option value="3">Mars</option><option value="4">Avril</option>
@@ -50,7 +50,7 @@
         </select>
       </div>
       <div class="champ">
-        <label for="annee">1<sup>re</sup> immatriculation — année</label>
+        <label for="annee">1<sup>re</sup> immatriculation, année</label>
         <select id="annee"></select>
       </div>
       <div class="champ">
@@ -95,7 +95,7 @@
         <input type="number" id="enfants" min="0" max="15" value="0">
       </div>
       <div class="champ">
-        <label for="prix">Prix du véhicule <span class="muted">(€, optionnel — pour le taux d'arnaque)</span></label>
+        <label for="prix">Prix du véhicule <span class="muted">(€, optionnel : pour le taux d'arnaque)</span></label>
         <input type="number" id="prix" min="0" step="any" placeholder="ex : 35 000">
       </div>
     </div>
@@ -131,7 +131,7 @@
 </main>
 
 <footer>
-  <p>CarboScam — fait avec rage et des barèmes officiels.
+  <p>CarboScam ; fait avec rage et des barèmes officiels.
     Recherche véhicules : <a href="https://data.ademe.fr/datasets/ademe-car-labelling" target="_blank" rel="noopener">ADEME Car Labelling</a> ·
     <a href="https://github.com/Orion-FR/CarboScam" target="_blank" rel="noopener">Code source</a></p>
   <p class="muted">Aucune donnée ne quitte votre navigateur (à part vos illusions).</p>

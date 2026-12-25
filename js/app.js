@@ -1,5 +1,5 @@
 /* =========================================================================
- * CarboScam — Logique de calcul + interface
+ * CarboScam : Logique de calcul + interface
  * ========================================================================= */
 'use strict';
 
@@ -286,7 +286,7 @@ async function chercherVehicule(q) {
 function afficherSuggestions(items) {
   const box = $('#suggestions');
   if (!items.length) {
-    box.innerHTML = '<div class="sugg-vide">Aucun résultat — véhicule trop exotique ou trop vieux pour le catalogue ADEME. Saisissez les infos à la main.</div>';
+    box.innerHTML = '<div class="sugg-vide">Aucun résultat : véhicule trop exotique ou trop vieux pour le catalogue ADEME. Saisissez les infos à la main.</div>';
     box.hidden = false;
     return;
   }

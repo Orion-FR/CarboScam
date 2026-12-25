@@ -1,5 +1,5 @@
 /* =========================================================================
- * CarboScam — Données fiscales officielles
+ * CarboScam : Données fiscales officielles
  * ========================================================================= */
 
 // ---- Séquence de montants NEDC 2017/2018 (au gramme, à partir du seuil) ----
@@ -88,7 +88,7 @@ const BAREMES_MASSE = {
 };
 
 /* Coefficient forfaitaire de décote (occasion importée, depuis mars 2025).
- * [ancienneté max en mois, % de réfaction] — mois entamés. */
+/* [ancienneté max en mois, % de réfaction] : mois entamés. */
 const DECOTE_IMPORT = [
   [3, 3], [6, 6], [9, 9], [12, 12], [18, 16], [24, 20], [36, 28],
   [48, 33], [60, 38], [72, 43], [84, 48], [96, 53], [108, 58],
@@ -125,7 +125,7 @@ const REGIONS = {
   'mayotte':                { nom: 'Mayotte',                   cv: 30.00, elec: 1 }
 };
 
-const TAXE_FIXE = 11;        // Y4 — taxe fixe de gestion
-const REDEVANCE = 2.76;      // Y5 — redevance d'acheminement
+const TAXE_FIXE = 11;        // Y4 : taxe fixe de gestion
+const REDEVANCE = 2.76;      // Y5 : redevance d'acheminement
 
 const ADEME_API = 'https://data.ademe.fr/data-fair/api/v1/datasets/ademe-car-labelling/lines';
